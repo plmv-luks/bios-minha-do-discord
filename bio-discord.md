@@ -1,2 +1,2 @@
-**`[lukas@fedora ~/TSV-Manager]$`** **`git push origin main`**
-　└ `TSV Manager` **|** `Deploying...`
+**`[lukas@fedora ~]$`** **`curl`** https://plmv.online
+　└ `portfolio` **|** `sobre mim` **|** `Online ✓`
